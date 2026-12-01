@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rogow Indonesia, roti kopi Let’s Gooow</title>
+  <meta name="description" content="Butter Coffee Rp6.000 dari Rogow Indonesia, roti kopi karya anak SMA di Bandung. Pesan lewat WhatsApp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bowlby+One+SC&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="bean" viewBox="0 0 60 80"><ellipse cx="30" cy="40" rx="24" ry="34"/><path d="M30 8c-10 14 10 30 0 64" fill="none" stroke-width="5" stroke-linecap="round"/></symbol>
+  </svg>
+  <header class="mast">
+    <div class="container mast__row">
+      <a class="mast__mark" href="#top" aria-label="Rogow, ke atas">Rogow</a>
+      <nav class="mast__nav" aria-label="Utama">
+        <a href="#butter-coffee">Butter Coffee</a>
+        <a href="#sekolah">Sekolah</a>
+        <a class="btn btn--primary btn--small" href="https://wa.me/6285121567434" target="_blank" rel="noopener">Pesan</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__head">Roti kopi, let’s gooow.</h1>
+        <div class="hero__stage">
+          <div class="roti3d" id="roti3d" tabindex="0" role="img" aria-label="Roti kopi 3D, seret untuk memutar"></div>
+          <p class="hero__price fill" aria-hidden="true"><span>Rp</span>6.000</p>
+          <svg class="badge" viewBox="0 0 200 200" aria-hidden="true">
+            <defs><path id="ring" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+            <circle cx="100" cy="100" r="98"/>
+            <text><textPath href="#ring">ROTI KOPI ✦ LET’S GOOOW ✦ ROGOW ✦ </textPath></text>
+          </svg>
+          <p class="hero__hint">Seret rotinya</p>
+        </div>
+        <div class="hero__foot">
+          <p class="lead">Butter Coffee, roti kopi gurih buatan anak SMA di Bandung.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="https://wa.me/6285121567434" target="_blank" rel="noopener">Pesan lewat WhatsApp</a>
+            <a class="btn" href="#butter-coffee">Lihat rotinya</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>Roti kopi</span><svg class="tbean"><use href="#bean"/></svg><span>Let’s gooow</span><svg class="tbean"><use href="#bean"/></svg><span>Butter Coffee Rp6.000</span><svg class="tbean"><use href="#bean"/></svg><span>Karya anak SMA</span><svg class="tbean"><use href="#bean"/></svg>
+        <span>Roti kopi</span><svg class="tbean"><use href="#bean"/></svg><span>Let’s gooow</span><svg class="tbean"><use href="#bean"/></svg><span>Butter Coffee Rp6.000</span><svg class="tbean"><use href="#bean"/></svg><span>Karya anak SMA</span><svg class="tbean"><use href="#bean"/></svg>
+      </div>
+    </div>
+
+    <section class="offer" id="butter-coffee" aria-labelledby="offer-head">
+      <div class="container offer__grid">
+        <figure class="offer__photo diecut diecut--photo" data-slot="butter-coffee" data-alt="Butter Coffee dari Rogow, roti kopi bulat dengan topping kopi">
+          <p class="slot-note">Foto Butter Coffee<br>800 × 1000 px</p>
+        </figure>
+        <div class="offer__box">
+          <h2 id="offer-head">Butter Coffee</h2>
+          <p class="offer__line">Roti kopi yang gurih dan wangi. Teman ngopi paling pas.</p>
+          <p class="offer__price num">Rp6.000 <small>per roti</small></p>
+
+          <form class="order" id="order" action="https://wa.me/6285121567434" target="_blank">
+            <label class="order__label" for="qty">Mau berapa?</label>
+            <div class="stepper">
+              <button type="button" class="stepper__btn" data-step="-1" aria-label="Kurangi satu">−</button>
+              <input id="qty" type="number" inputmode="numeric" min="1" max="200" value="5">
+              <button type="button" class="stepper__btn" data-step="1" aria-label="Tambah satu">+</button>
+            </div>
+            <p class="order__total" aria-live="polite">Total <b class="num" id="total">Rp30.000</b></p>
+            <input type="hidden" name="text" id="wa-text" value="Halo Rogow, saya mau pesan 5 Butter Coffee.">
+            <button class="btn btn--primary" type="submit">Kirim pesanan ke WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" aria-label="Tentang Rogow">
+      <div class="container band__inner">
+        <p class="band__line">Karya anak SMA untuk semua.</p>
+        <p class="band__tag tag">@rogow.indonesia</p>
+      </div>
+    </section>
+
+    <section class="schools" id="sekolah" aria-labelledby="schools-head">
+      <div class="container">
+        <div class="schools__top">
+          <h2 id="schools-head">Ada di sekolahmu?</h2>
+          <p>Rogow Schools sudah jualan di sekolah-sekolah ini.</p>
+        </div>
+        <ul class="sheet">
+          <li class="sticker">SMAN 11 Bandung</li>
+          <li class="sticker sticker--mark">SMA 1 Banjaran</li>
+          <li class="sticker sticker--ink">SMKN 3 Baleendah</li>
+          <li class="sticker sticker--ask"><a href="https://wa.me/6285121567434?text=Halo%20Rogow%2C%20sekolahku%20mau%20ikut%20Rogow%20Schools." target="_blank" rel="noopener">Sekolahmu belum ada? Chat kami</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="facts" aria-labelledby="facts-head">
+      <div class="container facts__grid">
+        <h2 id="facts-head">Cara pesan</h2>
+        <dl class="facts__list">
+          <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6285121567434" target="_blank" rel="noopener">0851-2156-7434</a></dd></div>
+          <div><dt>Instagram</dt><dd><a href="https://instagram.com/rogow.indonesia" target="_blank" rel="noopener">DM @rogow.indonesia</a></dd></div>
+          <div><dt>Harga</dt><dd>Mulai Rp6.000 per roti</dd></div>
+          <div><dt>Wilayah</dt><dd>Bandung dan sekolah mitra Rogow</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="close" aria-labelledby="close-head">
+      <div class="container close__inner">
+        <h2 id="close-head">Lapar? Let’s gooow.</h2>
+        <a class="btn btn--primary" href="https://wa.me/6285121567434" target="_blank" rel="noopener">Pesan Butter Coffee</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="container">
+      <p class="foot__mark">Rogow</p>
+      <p class="foot__text">Rogow Indonesia, roti kopi karya anak SMA di Bandung. Pesan lewat <a href="https://wa.me/6285121567434" target="_blank" rel="noopener">WhatsApp</a> atau <a href="https://instagram.com/rogow.indonesia" target="_blank" rel="noopener">Instagram</a>.</p>
+      <p class="foot__legal">© 2026 Rogow Indonesia</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="vendor/three.min.js"></script>
+  <script src="roti3d.js"></script>
+  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
+  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+</body>
+</html>
